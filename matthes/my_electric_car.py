@@ -1,4 +1,4 @@
-from car import ElectricCar
+from car import car_inst12
 
 my_leaf = ElectricCar('nissan', 'leaf', 2024)
 print(my_leaf.get_descriptive_name())
