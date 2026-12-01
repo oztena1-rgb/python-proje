@@ -1,6 +1,6 @@
 from pathlib import Path
 
-path = Path('pi_digits.txt')
-contents = path.read_text()
+path = Path(r"C:\Users\Aozte\OneDrive\Belgeler\OneNote Not Defterleri\pi_digits.txt")
+contents = path.read_text(encoding="utf-8")
 print(contents)
 
