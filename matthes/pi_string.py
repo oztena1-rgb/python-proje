@@ -1,7 +1,7 @@
 from pathlib import Path
 
 path = Path("matthes") / "pi_digits.txt"
-contents = path.read_txt()
+contents = path.read_text()
 
 lines = contents.splitlines()
 pi_string = ''
