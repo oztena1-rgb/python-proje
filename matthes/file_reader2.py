@@ -1,4 +1,4 @@
-from Path import Path
+from Pathlib import Path
 
 path = Path('pi_digits.txt')
 contents = path.read_text()
@@ -6,4 +6,4 @@ contents = path.read_text()
 lines = contents.splitlines()
 for line in lines:
     print(line)
-    
+
