@@ -1,5 +1,5 @@
-print('Give me two numbers, and I will divide them.')
-print('Enter 'q' to quit.")
+print("Give me two numbers, and I will divide them.")
+print("Enter 'q' to quit.")
 
 while True:
     first_number = input("\nFirst number: ")
