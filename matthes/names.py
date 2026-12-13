@@ -9,5 +9,4 @@ while True:
     if last == 'q':
         brake
     formatted_name = get_formatted_name(first, last)
-    print(f"\nNeatly formatted name: {formatted_name}.")
-    
+    print(f"\tNeatly formatted name: {formatted_name}.")
