@@ -24,11 +24,12 @@ class AlienInvasion:
                     sys.exit()
 
             # Make the most recently drawn screen visible.
+            self.screen.fill(self.bg_color)
             pygame.display.flip()
 
 if __name__ == '__main__':
     # Make a game instance, and run the game.
     ai = AlienInvasion()
     ai.run_game()
-    
+
 
