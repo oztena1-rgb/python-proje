@@ -1,6 +1,7 @@
 import sys
-
 import pygame
+
+from matthes.settings import Settings
 
 class AlienInvasion:
     """Overall class to manage game assets and behavior."""
