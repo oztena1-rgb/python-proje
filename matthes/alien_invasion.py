@@ -1,8 +1,8 @@
 import sys
 import pygame
 
-from matthes.settings import Settings
-from matthes.ship import Ship
+from settings import Settings
+from settings import Ship
 class AlienInvasion:
     """Overall class to manage game assets and behavior."""
 
