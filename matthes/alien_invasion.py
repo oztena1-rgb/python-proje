@@ -35,8 +35,8 @@ class AlienInvasion:
 
             pygame.display.flip()
             self.clock.tick(60)  # EKLENECEK SATIR
-            
-            if __name__ == '__main__':
+
+if __name__ == '__main__':
     # Make a game instance, and run the game.
     ai = AlienInvasion()
     ai.run_game()
