@@ -24,16 +24,6 @@ class AlienInvasion:
         self.ship = Ship(self)
 
     def run_game(self):
-        self.screen = pygame.display.set_mode(
-        (self.settings.screen_width, self.settings.screen_height))
-        self.screen.fill(self.settings.bg_color)
-        self.ship.blitme()
-
-        # Make the most recently drawn screen visible.
-        pygame.display.flip()
-        self.clock.tick(60)  # EKLENECEK SATIR
-
-    def run_game(self):
         """Start the main loop for the game."""
         while True:
             for event in pygame.event.get():
@@ -45,7 +35,7 @@ class AlienInvasion:
 
             pygame.display.flip()
             self.clock.tick(60)  # EKLENECEK SATIR
-
+    
 if __name__ == '__main__':
     # Make a game instance, and run the game.
     ai = AlienInvasion()
