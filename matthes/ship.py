@@ -10,7 +10,7 @@ class Ship:
 
         # Load the ship image and get its rect.
         self.image = pygame.image.load('images/ship.bmp')
-        self.image = pygame.transform.scale(self.image, (60, 80))  # Resize the image to 50x50 pixels
+        self.image = pygame.transform.scale(self.image, (60, 80))
         self.rect = self.image.get_rect()
 
         # Start each new ship at the bottom center of the screen.
