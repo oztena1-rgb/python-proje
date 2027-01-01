@@ -5,6 +5,9 @@ from settings import Settings
 from ship import Ship
 class AlienInvasion:
     """Overall class to manage game assets and behavior."""
+        self.screen = pygame.display.set_mode(
+            (self.settings.screen_width, 
+             self.settings.screen_height))
 
     def __init__(self):
         """Initialize the game, and create game resources."""
